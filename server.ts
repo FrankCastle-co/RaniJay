@@ -4,6 +4,12 @@ import fs from "fs";
 import dotenv from "dotenv";
 import { createServer as createViteServer } from "vite";
 import { GoogleGenAI } from "@google/genai";
+import {
+  isFirebaseEnabled,
+  saveEstablishment,
+  fetchEstablishmentsFromFirestore,
+  verifyAndInitializeFirebase
+} from "./src/db/firebaseService.js";
 
 dotenv.config();
 
@@ -465,7 +471,11 @@ const getMockAnalytics = () => {
 setInterval(() => {
   // Let's pick a random service to advance
   const randomEst = establishments[Math.floor(Math.random() * establishments.length)];
+  if (!randomEst) return;
   const randomService = randomEst.services[Math.floor(Math.random() * randomEst.services.length)];
+  if (!randomService) return;
+
+  let didChange = false;
 
   // Only advance if there are actual people waiting
   const waitingTickets = randomService.queue.filter(t => t.status === "waiting");
@@ -477,6 +487,7 @@ setInterval(() => {
       nextTicket.guichet = randomService.activeGuichets[Math.floor(Math.random() * randomService.activeGuichets.length)] || "Guichet A";
       randomService.currentNumber = parseInt(nextTicket.number.split("-")[1], 10);
       console.log(`[SIMULATOR] Called ticket ${nextTicket.number} at ${randomEst.name} - ${randomService.name} to ${nextTicket.guichet}`);
+      didChange = true;
     }
   } else {
     // If no one is waiting, occasionally generate a fake ticket to keep the queue buzzing (representing other people joining)
@@ -500,7 +511,12 @@ setInterval(() => {
       };
       randomService.queue.push(newTicket);
       console.log(`[SIMULATOR] New customer ${randomName} (${newTicket.number}) joined ${randomEst.name} - ${randomService.name}`);
+      didChange = true;
     }
+  }
+
+  if (didChange && isFirebaseEnabled) {
+    saveEstablishment(randomEst).catch(e => console.error("Error saving simulator changes to Firestore:", e));
   }
 }, 12000); // Trigger every 12 seconds
 
@@ -542,6 +558,10 @@ app.post("/api/queues/join", (req, res) => {
   };
 
   srv.queue.push(newTicket);
+
+  if (isFirebaseEnabled) {
+    saveEstablishment(est).catch(e => console.error("Error saving joined queue to Firestore:", e));
+  }
 
   res.status(201).json({
     ticket: newTicket,
@@ -595,6 +615,9 @@ app.post("/api/queues/cancel", (req, res) => {
         const ticket = srv.queue[idx];
         srv.queue.splice(idx, 1);
         console.log(`[API] Cancelled ticket ${ticket.number}`);
+        if (isFirebaseEnabled) {
+          saveEstablishment(est).catch(e => console.error("Error saving cancelled queue to Firestore:", e));
+        }
         return res.json({ success: true, message: "Ticket cancelled successfully" });
       }
     }
@@ -639,6 +662,9 @@ app.post("/api/queues/snooze", (req, res) => {
         }
 
         console.log(`[API] Snoozed/delayed ticket ${ticket.number}`);
+        if (isFirebaseEnabled) {
+          saveEstablishment(est).catch(e => console.error("Error saving snoozed queue to Firestore:", e));
+        }
         return res.json({ success: true, message: "Ticket delayed by 3 spots." });
       }
     }
@@ -671,6 +697,9 @@ app.post("/api/merchant/action", (req, res) => {
 
     const waiting = srv.queue.filter(t => t.status === "waiting");
     if (waiting.length === 0) {
+      if (isFirebaseEnabled) {
+        saveEstablishment(est).catch(e => console.error("Error saving call_next empty to Firestore:", e));
+      }
       return res.json({ message: "La file d'attente est vide.", ticket: null });
     }
 
@@ -679,6 +708,10 @@ app.post("/api/merchant/action", (req, res) => {
     nextTicket.guichet = guichet || srv.activeGuichets[0] || "Guichet 1";
     srv.currentNumber = parseInt(nextTicket.number.split("-")[1], 10);
 
+    if (isFirebaseEnabled) {
+      saveEstablishment(est).catch(e => console.error("Error saving call_next to Firestore:", e));
+    }
+
     return res.json({ success: true, ticket: nextTicket, currentNumber: srv.currentNumber });
   }
 
@@ -686,6 +719,9 @@ app.post("/api/merchant/action", (req, res) => {
     const ticket = srv.queue.find(t => t.id === ticketId);
     if (ticket) {
       ticket.status = "completed";
+      if (isFirebaseEnabled) {
+        saveEstablishment(est).catch(e => console.error("Error saving complete to Firestore:", e));
+      }
       return res.json({ success: true, ticket });
     }
   }
@@ -694,6 +730,9 @@ app.post("/api/merchant/action", (req, res) => {
     const ticket = srv.queue.find(t => t.id === ticketId);
     if (ticket) {
       ticket.status = "noshow";
+      if (isFirebaseEnabled) {
+        saveEstablishment(est).catch(e => console.error("Error saving noshow to Firestore:", e));
+      }
       return res.json({ success: true, ticket });
     }
   }
@@ -795,6 +834,21 @@ Donne des réponses courtes, directes et bien structurées avec du Markdown (puc
 // --- VITE MIDDLEWARE SETUP ---
 
 async function startServer() {
+  if (isFirebaseEnabled) {
+    console.log("RaniJay Server: Triggering background Firebase integration...");
+    (async () => {
+      try {
+        const dbData = await verifyAndInitializeFirebase(establishments);
+        if (dbData && dbData.length > 0) {
+          establishments = dbData;
+          console.log(`RaniJay Server: Successfully synchronized with Firestore. Loaded ${establishments.length} establishments.`);
+        }
+      } catch (e) {
+        console.error("RaniJay Server: Error during background Firebase initialization:", e);
+      }
+    })();
+  }
+
   if (process.env.NODE_ENV !== "production") {
     const vite = await createViteServer({
       server: {
