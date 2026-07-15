@@ -1,0 +1,6 @@
+{
+  "name": "RANI JAY",
+  "description": "Virtual queuing and wait-time optimization management platform for clinics, banks, and administrations in Algeria.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

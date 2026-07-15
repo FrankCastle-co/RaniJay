@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #321E48;   /* Deep Plum/Purple */
+  --color-brand-secondary: #43637E; /* Slate Blue */
+  --color-brand-accent: #65DCD5;    /* Bright Turquoise */
+  --color-brand-light: #D9FFF4;     /* Pale Mint/Ice Blue */
+  --font-sans: "Inter", "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@variant dark (&:where(.dark, .dark *));
+
+/* Base custom classes to make active focus points even cleaner */
+.shadow-brand {
+  box-shadow: 0 10px 30px -10px rgba(50, 30, 72, 0.15);
+}
+
+.shadow-brand-accent {
+  box-shadow: 0 10px 30px -10px rgba(101, 220, 213, 0.3);
+}
+
+/* Animation utilities */
+@keyframes ring {
+  0%, 100% { transform: rotate(0); }
+  10%, 30%, 50%, 70%, 90% { transform: rotate(-10deg); }
+  20%, 40%, 60%, 80% { transform: rotate(10deg); }
+}
+
+.animate-ring {
+  animation: ring 1s ease-in-out infinite;
+}
+
+/* Smooth transitions on theme switch */
+html,
+body,
+div,
+section,
+header,
+footer,
+nav,
+aside,
+main,
+button,
+input,
+textarea,
+select,
+label,
+span,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a,
+svg,
+img {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, box-shadow;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 400ms;
+}

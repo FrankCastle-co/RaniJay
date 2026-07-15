@@ -1,0 +1,2331 @@
+[
+  {
+    "id": 1,
+    "name": "Clinique Iris",
+    "category": "Santé Privée",
+    "subcategory": "Clinique",
+    "city": "Oran",
+    "address": "Hai Ennour POS 50, Lot N°10, Bir El Djir 31000",
+    "location": {
+      "lat": 35.707043,
+      "lng": -0.570127
+    },
+    "rating": 3.6,
+    "rating_count": 211,
+    "phone": "+213 770 50 97 14",
+    "google_place_id": "ChIJO3j8Aytjfg0RazA0eCMpht4",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJO3j8Aytjfg0RazA0eCMpht4"
+  },
+  {
+    "id": 2,
+    "name": "Cherrak El Ghosli Clinic",
+    "category": "Santé Privée",
+    "subcategory": "Clinique",
+    "city": "Oran",
+    "address": "22 Rue Belhandouz Adda, Oran 31000",
+    "location": {
+      "lat": 35.692904,
+      "lng": -0.627219
+    },
+    "rating": 3.9,
+    "rating_count": 135,
+    "phone": "+213 770 33 43 05",
+    "google_place_id": "ChIJ-xR4BrOJfg0RHUTcUp6tTMI",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ-xR4BrOJfg0RHUTcUp6tTMI"
+  },
+  {
+    "id": 3,
+    "name": "Clinique Privée Bir El Djir",
+    "category": "Santé Privée",
+    "subcategory": "Clinique",
+    "city": "Oran",
+    "address": "PC4J+W6P, Bir El Djir",
+    "location": {
+      "lat": 35.707286,
+      "lng": -0.56943
+    },
+    "rating": 3.5,
+    "rating_count": 99,
+    "phone": "+213 40 43 45 86",
+    "google_place_id": "ChIJs3Z5bgBjfg0RuxbqUjyVlZs",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJs3Z5bgBjfg0RuxbqUjyVlZs"
+  },
+  {
+    "id": 4,
+    "name": "Clinical Ennadjah",
+    "category": "Santé Privée",
+    "subcategory": "Clinique",
+    "city": "Oran",
+    "address": "Rdpt Les 3 Cliniques, Oran 31000",
+    "location": {
+      "lat": 35.701582,
+      "lng": -0.597551
+    },
+    "rating": 3.4,
+    "rating_count": 74,
+    "phone": "+213 41 70 60 42",
+    "google_place_id": "ChIJHX_45YNifg0RtA9sbTF30Nw",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJHX_45YNifg0RtA9sbTF30Nw"
+  },
+  {
+    "id": 5,
+    "name": "Clinique El Kindy",
+    "category": "Santé Privée",
+    "subcategory": "Clinique",
+    "city": "Oran",
+    "address": "Boulevard Pédiatrique, Bir El Djir 31000",
+    "location": {
+      "lat": 35.732404,
+      "lng": -0.565049
+    },
+    "rating": 4.7,
+    "rating_count": 33,
+    "phone": "+213 550 82 96 55",
+    "google_place_id": "ChIJdQGA1juJfg0RWHzMkFyBC2A",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJdQGA1juJfg0RWHzMkFyBC2A"
+  },
+  {
+    "id": 6,
+    "name": "Clinique EL HAKIM",
+    "category": "Santé Privée",
+    "subcategory": "Clinique",
+    "city": "Oran",
+    "address": "Pont Albin Elhassi, Oran 31000",
+    "location": {
+      "lat": 35.663437,
+      "lng": -0.684939
+    },
+    "rating": 4.7,
+    "rating_count": 21,
+    "phone": "+213 555 21 72 49",
+    "google_place_id": "ChIJnbuZbuCLfg0Rh7aHG_8EukM",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJnbuZbuCLfg0Rh7aHG_8EukM"
+  },
+  {
+    "id": 7,
+    "name": "Clinical Ibn Sina",
+    "category": "Santé Privée",
+    "subcategory": "Clinique",
+    "city": "Oran",
+    "address": "M9F7+G4W, Oran",
+    "location": {
+      "lat": 35.673858,
+      "lng": -0.637176
+    },
+    "rating": 3.7,
+    "rating_count": 69,
+    "phone": "+213 41 24 26 37",
+    "google_place_id": "ChIJdaxnK6CJfg0R1KhNigvUk40",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJdaxnK6CJfg0R1KhNigvUk40"
+  },
+  {
+    "id": 8,
+    "name": "Clinique Al-rahmane",
+    "category": "Santé Privée",
+    "subcategory": "Clinique",
+    "city": "Oran",
+    "address": "Coopérative er rahmane, lot2, Bir El Djir",
+    "location": {
+      "lat": 35.716274,
+      "lng": -0.570215
+    },
+    "rating": 3.0,
+    "rating_count": 67,
+    "phone": "+213 41 27 32 80",
+    "google_place_id": "ChIJ7ViLcudifg0RAgiFMzEvTac",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ7ViLcudifg0RAgiFMzEvTac"
+  },
+  {
+    "id": 9,
+    "name": "Clinique Privée Alger - ENNAHDA",
+    "category": "Santé Privée",
+    "subcategory": "Clinique",
+    "city": "Alger",
+    "address": "54 Lotissement ennahda, Bir Mourad Raïs 16012",
+    "location": {
+      "lat": 36.730817,
+      "lng": 3.046657
+    },
+    "rating": 4.3,
+    "rating_count": 274,
+    "phone": "+213 551 23 24 55",
+    "google_place_id": "ChIJVc6SaZCtjxIRK4640t-SA0Y",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJVc6SaZCtjxIRK4640t-SA0Y"
+  },
+  {
+    "id": 10,
+    "name": "Clinique Du Val - El Biar",
+    "category": "Santé Privée",
+    "subcategory": "Clinique",
+    "city": "Alger",
+    "address": "12 Rue Warot, El Biar",
+    "location": {
+      "lat": 36.766766,
+      "lng": 3.02729
+    },
+    "rating": 4.3,
+    "rating_count": 1263,
+    "phone": "+213 551 11 82 18",
+    "google_place_id": "ChIJw4uPsSOzjxIRBi1uMl_Kxio",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJw4uPsSOzjxIRBi1uMl_Kxio"
+  },
+  {
+    "id": 11,
+    "name": "Clinique Les Sources",
+    "category": "Santé Privée",
+    "subcategory": "Clinique",
+    "city": "Alger",
+    "address": "Rue Musette Gabriel, Bir Mourad Raïs",
+    "location": {
+      "lat": 36.737146,
+      "lng": 3.059153
+    },
+    "rating": 4.2,
+    "rating_count": 389,
+    "phone": "+213 560 77 66 66",
+    "google_place_id": "ChIJzRiFzHitjxIRGVVOX-mpJgs",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJzRiFzHitjxIRGVVOX-mpJgs"
+  },
+  {
+    "id": 12,
+    "name": "Clinique Debussy",
+    "category": "Santé Privée",
+    "subcategory": "Clinique",
+    "city": "Alger",
+    "address": "Av. Mustapha Sayed El Ouali, Alger Centre 16000",
+    "location": {
+      "lat": 36.76488,
+      "lng": 3.046992
+    },
+    "rating": 4.3,
+    "rating_count": 43,
+    "phone": "+213 23 49 03 98",
+    "google_place_id": "ChIJ1ZIVW12yjxIRUzMjNR6iI78",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ1ZIVW12yjxIRUzMjNR6iI78"
+  },
+  {
+    "id": 13,
+    "name": "Clinique Aya",
+    "category": "Santé Privée",
+    "subcategory": "Clinique",
+    "city": "Alger",
+    "address": "Cité Sorécal, Birkhadem",
+    "location": {
+      "lat": 36.706313,
+      "lng": 3.066451
+    },
+    "rating": 3.0,
+    "rating_count": 348,
+    "phone": "+213 662 13 11 32",
+    "google_place_id": "ChIJyXnMwQStjxIRb5Y-MVuArso",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJyXnMwQStjxIRb5Y-MVuArso"
+  },
+  {
+    "id": 14,
+    "name": "Clinique El Qods",
+    "category": "Santé Privée",
+    "subcategory": "Clinique",
+    "city": "Alger",
+    "address": "16 Rue Icosium, Hydra",
+    "location": {
+      "lat": 36.745921,
+      "lng": 3.044759
+    },
+    "rating": 3.2,
+    "rating_count": 82,
+    "phone": "+213 550 59 19 95",
+    "google_place_id": "ChIJZa1L-HayjxIR3BX-W2V0Wn0",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJZa1L-HayjxIR3BX-W2V0Wn0"
+  },
+  {
+    "id": 15,
+    "name": "Clinique Alger - RAYNIS",
+    "category": "Santé Privée",
+    "subcategory": "Clinique",
+    "city": "Alger",
+    "address": "Bd sidi yahia, Bir Mourad Raïs 16000",
+    "location": {
+      "lat": 36.738186,
+      "lng": 3.032823
+    },
+    "rating": 4.6,
+    "rating_count": 74,
+    "phone": "+213 20 07 02 82",
+    "google_place_id": "ChIJYV15XgCtjxIRxB4FSUV9Q50",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJYV15XgCtjxIRxB4FSUV9Q50"
+  },
+  {
+    "id": 16,
+    "name": "Success Clinic",
+    "category": "Santé Privée",
+    "subcategory": "Clinique",
+    "city": "Alger",
+    "address": "Birkhadem 16029",
+    "location": {
+      "lat": 36.710564,
+      "lng": 3.05308
+    },
+    "rating": 4.2,
+    "rating_count": 217,
+    "phone": "+213 560 05 50 17",
+    "google_place_id": "ChIJv54cqqitjxIRVkkhD-D7bRs",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJv54cqqitjxIRVkkhD-D7bRs"
+  },
+  {
+    "id": 17,
+    "name": "Dr Menad Sid Ahmed (Pneumologue)",
+    "category": "Santé Privée",
+    "subcategory": "Cabinet médical spécialisé",
+    "city": "Oran",
+    "address": "Nahj Abderrahmane Mira, Oran",
+    "location": {
+      "lat": 35.699986,
+      "lng": -0.645361
+    },
+    "rating": 4.9,
+    "rating_count": 520,
+    "phone": "+213 775 34 44 03",
+    "google_place_id": "ChIJ4YZIXACJfg0RtSjcifevdJI",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ4YZIXACJfg0RtSjcifevdJI"
+  },
+  {
+    "id": 18,
+    "name": "Cabinet Dr ZATOUT Assma (Chirurgie générale)",
+    "category": "Santé Privée",
+    "subcategory": "Cabinet médical spécialisé",
+    "city": "Oran",
+    "address": "Bd Ahmed Benabderrazek, Oran 31000",
+    "location": {
+      "lat": 35.681577,
+      "lng": -0.655986
+    },
+    "rating": null,
+    "rating_count": null,
+    "phone": "+213 676 08 47 72",
+    "google_place_id": "ChIJxzhzLaqJfg0Rq9d2dbA7PeA",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJxzhzLaqJfg0Rq9d2dbA7PeA"
+  },
+  {
+    "id": 19,
+    "name": "Médecine du Travail - Cabinet Médical",
+    "category": "Santé Privée",
+    "subcategory": "Cabinet médical spécialisé",
+    "city": "Oran",
+    "address": "Oran 31000",
+    "location": {
+      "lat": 35.712698,
+      "lng": -0.602938
+    },
+    "rating": 5.0,
+    "rating_count": 4,
+    "phone": "+213 541 18 57 62",
+    "google_place_id": "ChIJoeQAgDSJfg0RybKqXCHlw-w",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJoeQAgDSJfg0RybKqXCHlw-w"
+  },
+  {
+    "id": 20,
+    "name": "Dr Attaf (Médecine intensive cardiovasculaire)",
+    "category": "Santé Privée",
+    "subcategory": "Cabinet médical spécialisé",
+    "city": "Oran",
+    "address": "Bir El Djir",
+    "location": {
+      "lat": 35.751343,
+      "lng": -0.548826
+    },
+    "rating": 5.0,
+    "rating_count": 9,
+    "phone": "+213 774 13 32 96",
+    "google_place_id": "ChIJ-3B5A7J9fg0RQNFOhbecBh8",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ-3B5A7J9fg0RQNFOhbecBh8"
+  },
+  {
+    "id": 21,
+    "name": "Cabinet Dr Fakih Tawfiq",
+    "category": "Santé Privée",
+    "subcategory": "Cabinet médical spécialisé",
+    "city": "Oran",
+    "address": "Oran 31000",
+    "location": {
+      "lat": 35.72222,
+      "lng": -0.585607
+    },
+    "rating": 4.7,
+    "rating_count": 29,
+    "phone": "+213 656 28 92 19",
+    "google_place_id": "ChIJZ2cI7dWLfg0RPIqZUAqxnh0",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJZ2cI7dWLfg0RPIqZUAqxnh0"
+  },
+  {
+    "id": 22,
+    "name": "Cabinet Dr GANA",
+    "category": "Santé Privée",
+    "subcategory": "Cabinet médical spécialisé",
+    "city": "Oran",
+    "address": "Oran",
+    "location": {
+      "lat": 35.712621,
+      "lng": -0.602954
+    },
+    "rating": 5.0,
+    "rating_count": 7,
+    "phone": "+213 560 13 17 43",
+    "google_place_id": "ChIJb-BT3oxjfg0RFOZT3rOJ_Lg",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJb-BT3oxjfg0RFOZT3rOJ_Lg"
+  },
+  {
+    "id": 23,
+    "name": "Cabinet Médical Total Santé",
+    "category": "Santé Privée",
+    "subcategory": "Cabinet médical spécialisé",
+    "city": "Alger",
+    "address": "Lot 31, Birkhadem",
+    "location": {
+      "lat": 36.727395,
+      "lng": 3.037765
+    },
+    "rating": 4.9,
+    "rating_count": 55,
+    "phone": "+213 550 06 25 11",
+    "google_place_id": "ChIJ43fpGwCtjxIREb5PSiDsV8w",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ43fpGwCtjxIREb5PSiDsV8w"
+  },
+  {
+    "id": 24,
+    "name": "Cabinet Dr K.Abdoune (Cardio-Endocrino)",
+    "category": "Santé Privée",
+    "subcategory": "Cabinet médical spécialisé",
+    "city": "Alger",
+    "address": "Bouzareah 16340",
+    "location": {
+      "lat": 36.785229,
+      "lng": 3.00998
+    },
+    "rating": 4.9,
+    "rating_count": 11,
+    "phone": "+213 799 72 38 78",
+    "google_place_id": "ChIJh7uIOwCxjxIRA_s9YN-19qo",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJh7uIOwCxjxIRA_s9YN-19qo"
+  },
+  {
+    "id": 25,
+    "name": "Dr Zioui A (Médecine interne/Nutrition)",
+    "category": "Santé Privée",
+    "subcategory": "Cabinet médical spécialisé",
+    "city": "Alger",
+    "address": "Cité 337 296 Logts, Gué de Constantine 16064",
+    "location": {
+      "lat": 36.699592,
+      "lng": 3.072584
+    },
+    "rating": 5.0,
+    "rating_count": 10,
+    "phone": "+213 549 67 46 87",
+    "google_place_id": "ChIJy5rXdY6tjxIRDN5o5t1DzqY",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJy5rXdY6tjxIRDN5o5t1DzqY"
+  },
+  {
+    "id": 26,
+    "name": "ALLO DOCTEUR Cabinet médical",
+    "category": "Santé Privée",
+    "subcategory": "Cabinet médical spécialisé",
+    "city": "Alger",
+    "address": "Oued Koriche",
+    "location": {
+      "lat": 36.780221,
+      "lng": 3.040501
+    },
+    "rating": 5.0,
+    "rating_count": 2,
+    "phone": "+213 770 31 22 00",
+    "google_place_id": "ChIJ8bxFC0izjxIRoZMacuo43lI",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ8bxFC0izjxIRoZMacuo43lI"
+  },
+  {
+    "id": 27,
+    "name": "Cabinet Dr Khamchane Linda (Mésothérapie/Acupuncture)",
+    "category": "Santé Privée",
+    "subcategory": "Cabinet médical spécialisé",
+    "city": "Alger",
+    "address": "5eme Rue, Kouba",
+    "location": {
+      "lat": 36.722919,
+      "lng": 3.082685
+    },
+    "rating": 5.0,
+    "rating_count": 31,
+    "phone": "+213 558 76 60 62",
+    "google_place_id": "ChIJsblh-fqtjxIRbKBtn4OY_yk",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJsblh-fqtjxIRbKBtn4OY_yk"
+  },
+  {
+    "id": 28,
+    "name": "Cabinet Dr Chergui (Médecine interne)",
+    "category": "Santé Privée",
+    "subcategory": "Cabinet médical spécialisé",
+    "city": "Alger",
+    "address": "Ouled Fayet",
+    "location": {
+      "lat": 36.731429,
+      "lng": 2.958343
+    },
+    "rating": 4.9,
+    "rating_count": 17,
+    "phone": "+213 557 98 18 43",
+    "google_place_id": "ChIJb06ZeySvjxIRokpiYL_Lr5M",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJb06ZeySvjxIRokpiYL_Lr5M"
+  },
+  {
+    "id": 29,
+    "name": "Laboratoire SinDia Oran (Dr Ilyes Faid)",
+    "category": "Santé Privée",
+    "subcategory": "Laboratoire d'analyses",
+    "city": "Oran",
+    "address": "Lot 25, Bloc B, Bir El Djir 31085",
+    "location": {
+      "lat": 35.697072,
+      "lng": -0.591085
+    },
+    "rating": 4.7,
+    "rating_count": 755,
+    "phone": "+213 770 28 08 20",
+    "google_place_id": "ChIJY01wfjxjfg0RsIFNwUKD3s8",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJY01wfjxjfg0RsIFNwUKD3s8"
+  },
+  {
+    "id": 30,
+    "name": "Laboratoire de Biologie/Analyses Médicales Oran",
+    "category": "Santé Privée",
+    "subcategory": "Laboratoire d'analyses",
+    "city": "Oran",
+    "address": "2 rue Benomari, Oran 31000",
+    "location": {
+      "lat": 35.703104,
+      "lng": -0.644738
+    },
+    "rating": 5.0,
+    "rating_count": 2,
+    "phone": "+33 6 48 59 72 35",
+    "google_place_id": "ChIJo4de2XKJfg0RerJ-C98WpQ8",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJo4de2XKJfg0RerJ-C98WpQ8"
+  },
+  {
+    "id": 31,
+    "name": "Laboratoire Biopole",
+    "category": "Santé Privée",
+    "subcategory": "Laboratoire d'analyses",
+    "city": "Oran",
+    "address": "Route de l'inessm, Oran 31000",
+    "location": {
+      "lat": 35.67193,
+      "lng": -0.630196
+    },
+    "rating": 4.8,
+    "rating_count": 52,
+    "phone": "+213 41 24 97 67",
+    "google_place_id": "ChIJCUo6T_6Jfg0Ra1UFjGgjarw",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJCUo6T_6Jfg0Ra1UFjGgjarw"
+  },
+  {
+    "id": 32,
+    "name": "Laboratoire S. MAZOUZ",
+    "category": "Santé Privée",
+    "subcategory": "Laboratoire d'analyses",
+    "city": "Oran",
+    "address": "72 Bd Dr Benzerdjeb, Oran",
+    "location": {
+      "lat": 35.69546,
+      "lng": -0.642874
+    },
+    "rating": 4.3,
+    "rating_count": 95,
+    "phone": "+213 40 55 42 96",
+    "google_place_id": "ChIJt8jRIf6Ifg0RsbTp_FeIAsk",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJt8jRIf6Ifg0RsbTp_FeIAsk"
+  },
+  {
+    "id": 33,
+    "name": "Laboratoire Dr BOULARAS A",
+    "category": "Santé Privée",
+    "subcategory": "Laboratoire d'analyses",
+    "city": "Oran",
+    "address": "hôpital 1er Novembre, Oran",
+    "location": {
+      "lat": 35.696838,
+      "lng": -0.586152
+    },
+    "rating": 4.2,
+    "rating_count": 5,
+    "phone": "+213 656 13 65 69",
+    "google_place_id": "ChIJTwU04Eljfg0RG6jJocZ-Z44",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJTwU04Eljfg0RG6jJocZ-Z44"
+  },
+  {
+    "id": 34,
+    "name": "Laboratoire INNOVALAB Dr Berrabah",
+    "category": "Santé Privée",
+    "subcategory": "Laboratoire d'analyses",
+    "city": "Oran",
+    "address": "Plateau, Oran 31000",
+    "location": {
+      "lat": 35.696643,
+      "lng": -0.641291
+    },
+    "rating": 4.5,
+    "rating_count": 40,
+    "phone": "+213 40 55 44 89",
+    "google_place_id": "ChIJFXdwd5KJfg0ROliKhqBO_UQ",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJFXdwd5KJfg0ROliKhqBO_UQ"
+  },
+  {
+    "id": 35,
+    "name": "Laboratoire LB Lab Dr L. BENGRICHE",
+    "category": "Santé Privée",
+    "subcategory": "Laboratoire d'analyses",
+    "city": "Alger",
+    "address": "7 square Port Said, Casbah, Alger Centre",
+    "location": {
+      "lat": 36.780816,
+      "lng": 3.060304
+    },
+    "rating": 5.0,
+    "rating_count": 15,
+    "phone": "+213 550 36 37 00",
+    "google_place_id": "ChIJHTJGQKKzjxIRplKeUZGR48I",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJHTJGQKKzjxIRplKeUZGR48I"
+  },
+  {
+    "id": 36,
+    "name": "ClinicLab Dr F.Hammoudi",
+    "category": "Santé Privée",
+    "subcategory": "Laboratoire d'analyses",
+    "city": "Alger",
+    "address": "Rue Des Rosier, Bourouba 16162",
+    "location": {
+      "lat": 36.716569,
+      "lng": 3.118857
+    },
+    "rating": 5.0,
+    "rating_count": 21,
+    "phone": "+213 670 64 06 56",
+    "google_place_id": "ChIJ2_uVXABTjhIRpnXf0SNVEJY",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ2_uVXABTjhIRpnXf0SNVEJY"
+  },
+  {
+    "id": 37,
+    "name": "Laboratoire Massen",
+    "category": "Santé Privée",
+    "subcategory": "Laboratoire d'analyses",
+    "city": "Alger",
+    "address": "129 Bd Colonel Krim Belkacem, Alger Centre",
+    "location": {
+      "lat": 36.767296,
+      "lng": 3.048292
+    },
+    "rating": 4.0,
+    "rating_count": 74,
+    "phone": "+213 781 48 59 18",
+    "google_place_id": "ChIJG2VIErCzjxIRyHh8_syHJEg",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJG2VIErCzjxIRyHh8_syHJEg"
+  },
+  {
+    "id": 38,
+    "name": "Laboratoire Dr KACED",
+    "category": "Santé Privée",
+    "subcategory": "Laboratoire d'analyses",
+    "city": "Alger",
+    "address": "Chéraga 16002",
+    "location": {
+      "lat": 36.761687,
+      "lng": 2.951294
+    },
+    "rating": 4.9,
+    "rating_count": 104,
+    "phone": "+213 560 43 27 91",
+    "google_place_id": "ChIJY_kO4BOwjxIRdu4YUXhIDhs",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJY_kO4BOwjxIRdu4YUXhIDhs"
+  },
+  {
+    "id": 39,
+    "name": "Laboratoire Bioplus",
+    "category": "Santé Privée",
+    "subcategory": "Laboratoire d'analyses",
+    "city": "Alger",
+    "address": "Chem. Les Sources, Algiers 16000",
+    "location": {
+      "lat": 36.772294,
+      "lng": 3.040245
+    },
+    "rating": 3.9,
+    "rating_count": 71,
+    "phone": "+213 553 64 82 48",
+    "google_place_id": "ChIJ38Ui_UayjxIROqd6xuJJOFU",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ38Ui_UayjxIROqd6xuJJOFU"
+  },
+  {
+    "id": 40,
+    "name": "Laboratoire DZAIR LAM Pr S.Hadjali",
+    "category": "Santé Privée",
+    "subcategory": "Laboratoire d'analyses",
+    "city": "Alger",
+    "address": "28 Rue Colonel Mohamed Chabani, Sidi M'Hamed",
+    "location": {
+      "lat": 36.76429,
+      "lng": 3.051558
+    },
+    "rating": 4.7,
+    "rating_count": 64,
+    "phone": "+213 552 67 93 76",
+    "google_place_id": "ChIJD-wxnTGzjxIR3otsrsb2dg0",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJD-wxnTGzjxIR3otsrsb2dg0"
+  },
+  {
+    "id": 41,
+    "name": "Trust Bank Algeria",
+    "category": "Finance & Institutions",
+    "subcategory": "Agence bancaire",
+    "city": "Oran",
+    "address": "PC63+P2R, Oran",
+    "location": {
+      "lat": 35.711865,
+      "lng": -0.597477
+    },
+    "rating": 3.0,
+    "rating_count": 28,
+    "phone": "+213 41 42 41 68",
+    "google_place_id": "ChIJxf93HZxifg0RRwSrRVzJIHY",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJxf93HZxifg0RRwSrRVzJIHY"
+  },
+  {
+    "id": 42,
+    "name": "CPA Soumam",
+    "category": "Finance & Institutions",
+    "subcategory": "Agence bancaire",
+    "city": "Oran",
+    "address": "P933+FFM, Oran",
+    "location": {
+      "lat": 35.703709,
+      "lng": -0.646316
+    },
+    "rating": 3.6,
+    "rating_count": 26,
+    "phone": null,
+    "google_place_id": "ChIJ_81LVPqIfg0RSTD1mBIzmCI",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ_81LVPqIfg0RSTD1mBIzmCI"
+  },
+  {
+    "id": 43,
+    "name": "Société Générale Algerie",
+    "category": "Finance & Institutions",
+    "subcategory": "Agence bancaire",
+    "city": "Oran",
+    "address": "Rue de Soeurs Benslimane, Oran",
+    "location": {
+      "lat": 35.704183,
+      "lng": -0.645564
+    },
+    "rating": 1.9,
+    "rating_count": 30,
+    "phone": "+213 41 29 29 06",
+    "google_place_id": "ChIJCVoDRvqIfg0RB0_B_PZ1cYY",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJCVoDRvqIfg0RB0_B_PZ1cYY"
+  },
+  {
+    "id": 44,
+    "name": "CREDIT POPULAIRE",
+    "category": "Finance & Institutions",
+    "subcategory": "Agence bancaire",
+    "city": "Oran",
+    "address": "84 Av. Aspt Hammou Mokhtar, Oran",
+    "location": {
+      "lat": 35.698412,
+      "lng": -0.619785
+    },
+    "rating": 4.0,
+    "rating_count": 4,
+    "phone": "+213 41 28 11 71",
+    "google_place_id": "ChIJ1cSgnDWIfg0RrBd_xNUidX4",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ1cSgnDWIfg0RrBd_xNUidX4"
+  },
+  {
+    "id": 45,
+    "name": "Banque Extérieure d'Algerie (BEA Oran)",
+    "category": "Finance & Institutions",
+    "subcategory": "Agence bancaire",
+    "city": "Oran",
+    "address": "Av. Cheikh Abdelkader, Oran",
+    "location": {
+      "lat": 35.68807,
+      "lng": -0.644147
+    },
+    "rating": 3.5,
+    "rating_count": 13,
+    "phone": null,
+    "google_place_id": "ChIJwyRVJwSJfg0RdfYPXQtzrSg",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJwyRVJwSJfg0RdfYPXQtzrSg"
+  },
+  {
+    "id": 46,
+    "name": "NATIXIS-Banque",
+    "category": "Finance & Institutions",
+    "subcategory": "Agence bancaire",
+    "city": "Oran",
+    "address": "Bvd Emir AEK, Oran",
+    "location": {
+      "lat": 35.700061,
+      "lng": -0.601672
+    },
+    "rating": 2.9,
+    "rating_count": 27,
+    "phone": null,
+    "google_place_id": "ChIJ_U_FPPuIfg0R38ShCR41DRg",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ_U_FPPuIfg0R38ShCR41DRg"
+  },
+  {
+    "id": 47,
+    "name": "Bnp Paribas Agence les Palmiers",
+    "category": "Finance & Institutions",
+    "subcategory": "Agence bancaire",
+    "city": "Oran",
+    "address": "N2A, Oran",
+    "location": {
+      "lat": 35.67283,
+      "lng": -0.639359
+    },
+    "rating": 2.3,
+    "rating_count": 29,
+    "phone": "+213 41 34 10 79",
+    "google_place_id": "ChIJATHwV3WJfg0RXvPvqWaOFSk",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJATHwV3WJfg0RXvPvqWaOFSk"
+  },
+  {
+    "id": 48,
+    "name": "CPA St Hubert",
+    "category": "Finance & Institutions",
+    "subcategory": "Agence bancaire",
+    "city": "Oran",
+    "address": "M9F6+V23, Oran",
+    "location": {
+      "lat": 35.674645,
+      "lng": -0.639963
+    },
+    "rating": 2.5,
+    "rating_count": 28,
+    "phone": null,
+    "google_place_id": "ChIJZz7XvAqJfg0R-Qc6t8nn1ns",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJZz7XvAqJfg0R-Qc6t8nn1ns"
+  },
+  {
+    "id": 49,
+    "name": "Banque Extérieure d'Algérie (BEA) Centre",
+    "category": "Finance & Institutions",
+    "subcategory": "Agence bancaire",
+    "city": "Alger",
+    "address": "Bd Mohamed V, Alger Centre",
+    "location": {
+      "lat": 36.769948,
+      "lng": 3.054732
+    },
+    "rating": 2.8,
+    "rating_count": 24,
+    "phone": "+213 21 56 25 70",
+    "google_place_id": "ChIJFZ-bLFmyjxIRwbf4cajpbfk",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJFZ-bLFmyjxIRwbf4cajpbfk"
+  },
+  {
+    "id": 50,
+    "name": "CPA Direction Générale",
+    "category": "Finance & Institutions",
+    "subcategory": "Agence bancaire",
+    "city": "Alger",
+    "address": "02 Bd Colonel Amirouche, Alger Centre",
+    "location": {
+      "lat": 36.771674,
+      "lng": 3.059615
+    },
+    "rating": 2.3,
+    "rating_count": 49,
+    "phone": "+213 23 50 32 63",
+    "google_place_id": "ChIJC3gjHPmyjxIRyZdEvwCNVbw",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJC3gjHPmyjxIRyZdEvwCNVbw"
+  },
+  {
+    "id": 51,
+    "name": "Société Générale Dely Brahim",
+    "category": "Finance & Institutions",
+    "subcategory": "Agence bancaire",
+    "city": "Alger",
+    "address": "Dély Ibrahim",
+    "location": {
+      "lat": 36.761019,
+      "lng": 2.989919
+    },
+    "rating": 2.8,
+    "rating_count": 50,
+    "phone": "+213 21 33 65 30",
+    "google_place_id": "ChIJo7jDfcaxjxIRXLSMXSfmphI",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJo7jDfcaxjxIRXLSMXSfmphI"
+  },
+  {
+    "id": 52,
+    "name": "Société Générale Draria",
+    "category": "Finance & Institutions",
+    "subcategory": "Agence bancaire",
+    "city": "Alger",
+    "address": "Draria",
+    "location": {
+      "lat": 36.712407,
+      "lng": 2.997213
+    },
+    "rating": 2.4,
+    "rating_count": 47,
+    "phone": "+213 21 35 32 80",
+    "google_place_id": "ChIJh7-vrkKujxIRuP6mPNuo7zc",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJh7-vrkKujxIRuP6mPNuo7zc"
+  },
+  {
+    "id": 53,
+    "name": "Banque Crédit Populaire d'Algerie (Bab Ezzouar)",
+    "category": "Finance & Institutions",
+    "subcategory": "Agence bancaire",
+    "city": "Alger",
+    "address": "Bab Ezzouar",
+    "location": {
+      "lat": 36.715601,
+      "lng": 3.197965
+    },
+    "rating": 2.8,
+    "rating_count": 45,
+    "phone": null,
+    "google_place_id": "ChIJa4DJYpVRjhIRmgN8UtiTboQ",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJa4DJYpVRjhIRmgN8UtiTboQ"
+  },
+  {
+    "id": 54,
+    "name": "CNEP Direction Générale",
+    "category": "Finance & Institutions",
+    "subcategory": "Agence bancaire",
+    "city": "Alger",
+    "address": "Chéraga",
+    "location": {
+      "lat": 36.766834,
+      "lng": 2.946783
+    },
+    "rating": 2.6,
+    "rating_count": 64,
+    "phone": null,
+    "google_place_id": "ChIJLQbpTQ2wjxIR9szKSJmFCTY",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJLQbpTQ2wjxIR9szKSJmFCTY"
+  },
+  {
+    "id": 55,
+    "name": "CNEP Banque-104",
+    "category": "Finance & Institutions",
+    "subcategory": "Agence bancaire",
+    "city": "Alger",
+    "address": "92 Rue Didouche Mourad, Alger Centre",
+    "location": {
+      "lat": 36.765232,
+      "lng": 3.049027
+    },
+    "rating": 3.5,
+    "rating_count": 21,
+    "phone": null,
+    "google_place_id": "ChIJ6djaZ12yjxIRm1Rk24btq1g",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ6djaZ12yjxIRm1Rk24btq1g"
+  },
+  {
+    "id": 56,
+    "name": "Banque Nationale d'Algérie (BNA El Mouradia)",
+    "category": "Finance & Institutions",
+    "subcategory": "Agence bancaire",
+    "city": "Alger",
+    "address": "Av. Souidani Boudjemâa, El Mouradia",
+    "location": {
+      "lat": 36.747962,
+      "lng": 3.052233
+    },
+    "rating": 2.5,
+    "rating_count": 22,
+    "phone": "+213 21 43 97 19",
+    "google_place_id": "ChIJrcaF-W-yjxIRKKbBpCLeSgQ",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJrcaF-W-yjxIRKKbBpCLeSgQ"
+  },
+  {
+    "id": 57,
+    "name": "Algeria Central Post Office Oran",
+    "category": "Finance & Institutions",
+    "subcategory": "Bureau de poste",
+    "city": "Oran",
+    "address": "Rue Med Khemisti, Oran",
+    "location": {
+      "lat": 35.702617,
+      "lng": -0.645512
+    },
+    "rating": 4.2,
+    "rating_count": 44,
+    "phone": null,
+    "google_place_id": "ChIJLV55JPmIfg0RsfqFejHgn4g",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJLV55JPmIfg0RsfqFejHgn4g"
+  },
+  {
+    "id": 58,
+    "name": "Algérie Poste Bir El Djir",
+    "category": "Finance & Institutions",
+    "subcategory": "Bureau de poste",
+    "city": "Oran",
+    "address": "PC9J+WC2, Bir El Djir",
+    "location": {
+      "lat": 35.71976,
+      "lng": -0.568985
+    },
+    "rating": 2.9,
+    "rating_count": 18,
+    "phone": null,
+    "google_place_id": "ChIJwfY4zt1ifg0RyjkDSehX21w",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJwfY4zt1ifg0RyjkDSehX21w"
+  },
+  {
+    "id": 59,
+    "name": "Bureau de poste (N2A)",
+    "category": "Finance & Institutions",
+    "subcategory": "Bureau de poste",
+    "city": "Oran",
+    "address": "M978+Q6P, Oran",
+    "location": {
+      "lat": 35.664471,
+      "lng": -0.634437
+    },
+    "rating": 2.4,
+    "rating_count": 23,
+    "phone": null,
+    "google_place_id": "ChIJR7IPjpqJfg0RWuCcjCQ-lOg",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJR7IPjpqJfg0RWuCcjCQ-lOg"
+  },
+  {
+    "id": 60,
+    "name": "Centre De Tri Postal Saim Mohamed",
+    "category": "Finance & Institutions",
+    "subcategory": "Bureau de poste",
+    "city": "Oran",
+    "address": "Av. Saim Med, Oran",
+    "location": {
+      "lat": 35.69499,
+      "lng": -0.633196
+    },
+    "rating": 3.1,
+    "rating_count": 28,
+    "phone": null,
+    "google_place_id": "ChIJWWZbyayJfg0RfePmFMTJg5M",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJWWZbyayJfg0RfePmFMTJg5M"
+  },
+  {
+    "id": 61,
+    "name": "Agence des PTT Gambetta",
+    "category": "Finance & Institutions",
+    "subcategory": "Bureau de poste",
+    "city": "Oran",
+    "address": "P94J+RXP, Oran",
+    "location": {
+      "lat": 35.707079,
+      "lng": -0.61755
+    },
+    "rating": 2.9,
+    "rating_count": 7,
+    "phone": null,
+    "google_place_id": "ChIJ8Yjq0TmIfg0RiAkwVeR8Wf8",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ8Yjq0TmIfg0RiAkwVeR8Wf8"
+  },
+  {
+    "id": 62,
+    "name": "La Grande Poste d'Alger",
+    "category": "Finance & Institutions",
+    "subcategory": "Bureau de poste",
+    "city": "Alger",
+    "address": "Rue Larbi Ben M'hidi, Alger Centre",
+    "location": {
+      "lat": 36.772875,
+      "lng": 3.059389
+    },
+    "rating": 4.5,
+    "rating_count": 1139,
+    "phone": "+213 23 92 32 00",
+    "google_place_id": "ChIJVdH_r_eyjxIRL-Nwynfanx8",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJVdH_r_eyjxIRL-Nwynfanx8"
+  },
+  {
+    "id": 63,
+    "name": "Poste Centrale d'Alger",
+    "category": "Finance & Institutions",
+    "subcategory": "Bureau de poste",
+    "city": "Alger",
+    "address": "113 Rue A. Hocine, Alger Centre",
+    "location": {
+      "lat": 36.77358,
+      "lng": 3.059732
+    },
+    "rating": 4.7,
+    "rating_count": 12,
+    "phone": null,
+    "google_place_id": "ChIJCWc9BgCzjxIRnZygyt9pR_g",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJCWc9BgCzjxIRnZygyt9pR_g"
+  },
+  {
+    "id": 64,
+    "name": "Algérie Poste Bourouba",
+    "category": "Finance & Institutions",
+    "subcategory": "Bureau de poste",
+    "city": "Alger",
+    "address": "Bourouba",
+    "location": {
+      "lat": 36.715848,
+      "lng": 3.109725
+    },
+    "rating": 2.3,
+    "rating_count": 43,
+    "phone": null,
+    "google_place_id": "ChIJQQiXZ8ZSjhIRBRZQ86G4XgM",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJQQiXZ8ZSjhIRBRZQ86G4XgM"
+  },
+  {
+    "id": 65,
+    "name": "Post Office Les Sources",
+    "category": "Finance & Institutions",
+    "subcategory": "Bureau de poste",
+    "city": "Alger",
+    "address": "Bir Mourad Raïs",
+    "location": {
+      "lat": 36.733027,
+      "lng": 3.058091
+    },
+    "rating": 2.5,
+    "rating_count": 14,
+    "phone": null,
+    "google_place_id": "ChIJ86gzDlqtjxIRgIZtutXLqhM",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ86gzDlqtjxIRgIZtutXLqhM"
+  },
+  {
+    "id": 66,
+    "name": "Post Office Sorécal",
+    "category": "Finance & Institutions",
+    "subcategory": "Bureau de poste",
+    "city": "Alger",
+    "address": "Bab Ezzouar",
+    "location": {
+      "lat": 36.732781,
+      "lng": 3.187145
+    },
+    "rating": 2.8,
+    "rating_count": 72,
+    "phone": null,
+    "google_place_id": "ChIJy0LSQPtRjhIRZmqMI19Pj-M",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJy0LSQPtRjhIRZmqMI19Pj-M"
+  },
+  {
+    "id": 67,
+    "name": "Algérie Poste Hussein Dey",
+    "category": "Finance & Institutions",
+    "subcategory": "Bureau de poste",
+    "city": "Alger",
+    "address": "Hussein Dey",
+    "location": {
+      "lat": 36.740536,
+      "lng": 3.095757
+    },
+    "rating": 3.3,
+    "rating_count": 90,
+    "phone": null,
+    "google_place_id": "ChIJq49galWtjxIR8kry6waJfPo",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJq49galWtjxIR8kry6waJfPo"
+  },
+  {
+    "id": 68,
+    "name": "AXA Assurance Oran La Cannelle",
+    "category": "Finance & Institutions",
+    "subcategory": "Compagnie d'assurance",
+    "city": "Oran",
+    "address": "Cité Miramar, Oran",
+    "location": {
+      "lat": 35.706632,
+      "lng": -0.631904
+    },
+    "rating": 4.2,
+    "rating_count": 22,
+    "phone": "+213 770 08 02 80",
+    "google_place_id": "ChIJs7twhFqIfg0RNCFxxVNUWNU",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJs7twhFqIfg0RNCFxxVNUWNU"
+  },
+  {
+    "id": 69,
+    "name": "CAAT Assurances (Oran)",
+    "category": "Finance & Institutions",
+    "subcategory": "Compagnie d'assurance",
+    "city": "Oran",
+    "address": "P945+285, Oran",
+    "location": {
+      "lat": 35.705019,
+      "lng": -0.641655
+    },
+    "rating": 3.8,
+    "rating_count": 33,
+    "phone": "+213 41 33 32 40",
+    "google_place_id": "ChIJ5-Jf0E-Ifg0Rc3Dg8VX4vt4",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ5-Jf0E-Ifg0Rc3Dg8VX4vt4"
+  },
+  {
+    "id": 70,
+    "name": "AXA Assurance Millénium",
+    "category": "Finance & Institutions",
+    "subcategory": "Compagnie d'assurance",
+    "city": "Oran",
+    "address": "Boulevard Millénium, Oran 31000",
+    "location": {
+      "lat": 35.717139,
+      "lng": -0.601065
+    },
+    "rating": 3.9,
+    "rating_count": 49,
+    "phone": "+213 770 08 02 79",
+    "google_place_id": "ChIJW10W959ifg0RkY-k6txmuLE",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJW10W959ifg0RkY-k6txmuLE"
+  },
+  {
+    "id": 71,
+    "name": "CIAR Assurance 3280",
+    "category": "Finance & Institutions",
+    "subcategory": "Compagnie d'assurance",
+    "city": "Oran",
+    "address": "54 Av. d'Arcole, Oran",
+    "location": {
+      "lat": 35.705094,
+      "lng": -0.608268
+    },
+    "rating": 3.6,
+    "rating_count": 36,
+    "phone": null,
+    "google_place_id": "ChIJE5VOni-Ifg0RPezyVJgtmE0",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJE5VOni-Ifg0RPezyVJgtmE0"
+  },
+  {
+    "id": 72,
+    "name": "CRMA Oran",
+    "category": "Finance & Institutions",
+    "subcategory": "Compagnie d'assurance",
+    "city": "Oran",
+    "address": "Bir El Djir 31001",
+    "location": {
+      "lat": 35.699785,
+      "lng": -0.599578
+    },
+    "rating": 4.4,
+    "rating_count": 17,
+    "phone": "+213 41 82 24 75",
+    "google_place_id": "ChIJkRAZQF9jfg0Ri0jWZbQdsKw",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJkRAZQF9jfg0Ri0jWZbQdsKw"
+  },
+  {
+    "id": 73,
+    "name": "CASH Assurances Succursale Oran",
+    "category": "Finance & Institutions",
+    "subcategory": "Compagnie d'assurance",
+    "city": "Oran",
+    "address": "Centre de Conventions d'Oran, Oran",
+    "location": {
+      "lat": 35.725918,
+      "lng": -0.593669
+    },
+    "rating": 5.0,
+    "rating_count": 1,
+    "phone": "+213 41 62 13 54",
+    "google_place_id": "ChIJfzZp_Zxjfg0RZbRj7yhPkHQ",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJfzZp_Zxjfg0RZbRj7yhPkHQ"
+  },
+  {
+    "id": 74,
+    "name": "AGLIC SPA - L'Algérienne Vie",
+    "category": "Finance & Institutions",
+    "subcategory": "Compagnie d'assurance",
+    "city": "Alger",
+    "address": "05 Rue Raoul PAYEN, Hydra 16016",
+    "location": {
+      "lat": 36.74215,
+      "lng": 3.045152
+    },
+    "rating": 3.5,
+    "rating_count": 51,
+    "phone": "+213 23 47 36 83",
+    "google_place_id": "ChIJffopIqayjxIRH5Cs2wK64IE",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJffopIqayjxIRH5Cs2wK64IE"
+  },
+  {
+    "id": 75,
+    "name": "AXA Assurances Algérie",
+    "category": "Finance & Institutions",
+    "subcategory": "Compagnie d'assurance",
+    "city": "Alger",
+    "address": "Bd 11 décembre 1960, El Biar 16030",
+    "location": {
+      "lat": 36.761351,
+      "lng": 3.024689
+    },
+    "rating": 3.7,
+    "rating_count": 132,
+    "phone": "+213 21 98 23 00",
+    "google_place_id": "ChIJlRvgNXayjxIRxAgRrM5NXa4",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJlRvgNXayjxIRxAgRrM5NXa4"
+  },
+  {
+    "id": 76,
+    "name": "CAAT (Compagnie Algérienne d'Assurance)",
+    "category": "Finance & Institutions",
+    "subcategory": "Compagnie d'assurance",
+    "city": "Alger",
+    "address": "52 Rue des Frères Bouadou, Bir Mourad Raïs",
+    "location": {
+      "lat": 36.746351,
+      "lng": 3.087564
+    },
+    "rating": 3.7,
+    "rating_count": 96,
+    "phone": "+213 23 56 93 24",
+    "google_place_id": "ChIJ3z0Ql36tjxIRccpiBINESoo",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ3z0Ql36tjxIRccpiBINESoo"
+  },
+  {
+    "id": 77,
+    "name": "CIAR - Compagnie Internationale d'Assurance",
+    "category": "Finance & Institutions",
+    "subcategory": "Compagnie d'assurance",
+    "city": "Alger",
+    "address": "11 chemin des crêtes, Hydra 16000",
+    "location": {
+      "lat": 36.743745,
+      "lng": 3.033951
+    },
+    "rating": 3.7,
+    "rating_count": 126,
+    "phone": "+213 23 47 85 22",
+    "google_place_id": "ChIJT6bNewqyjxIRTwmD7Tvi9I4",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJT6bNewqyjxIRTwmD7Tvi9I4"
+  },
+  {
+    "id": 78,
+    "name": "UAR - Union Algérienne des Sociétés d'Assurance",
+    "category": "Finance & Institutions",
+    "subcategory": "Compagnie d'assurance",
+    "city": "Alger",
+    "address": "01 Lot, Bir Mourad Raïs",
+    "location": {
+      "lat": 36.735726,
+      "lng": 3.031724
+    },
+    "rating": 4.2,
+    "rating_count": 24,
+    "phone": "+213 21 54 74 98",
+    "google_place_id": "ChIJ4afCGo2tjxIRsI64Oo4MUJE",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ4afCGo2tjxIRsI64Oo4MUJE"
+  },
+  {
+    "id": 79,
+    "name": "TRUST ALGERIA ASSURANCES",
+    "category": "Finance & Institutions",
+    "subcategory": "Compagnie d'assurance",
+    "city": "Alger",
+    "address": "70 Chemin Larbi ALLIK, Hydra 16035",
+    "location": {
+      "lat": 36.743252,
+      "lng": 3.027389
+    },
+    "rating": 3.1,
+    "rating_count": 76,
+    "phone": "+213 98 240 05 96",
+    "google_place_id": "ChIJfdN4AfitjxIRqHolW8Ky6kY",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJfdN4AfitjxIRqHolW8Ky6kY"
+  },
+  {
+    "id": 80,
+    "name": "APC Bir El Djir",
+    "category": "Administrations Publiques",
+    "subcategory": "Mairie (APC)",
+    "city": "Oran",
+    "address": "PC9J+X9Q, Bir El Djir",
+    "location": {
+      "lat": 35.719971,
+      "lng": -0.569013
+    },
+    "rating": 4.8,
+    "rating_count": 4,
+    "phone": null,
+    "google_place_id": "ChIJF_-CJRNjfg0RUwchOcNBM9U",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJF_-CJRNjfg0RUwchOcNBM9U"
+  },
+  {
+    "id": 81,
+    "name": "Mairie Medina Djedida",
+    "category": "Administrations Publiques",
+    "subcategory": "Mairie (APC)",
+    "city": "Oran",
+    "address": "Av. des Martyrs de la Revolution, Oran",
+    "location": {
+      "lat": 35.691085,
+      "lng": -0.644497
+    },
+    "rating": 3.7,
+    "rating_count": 3,
+    "phone": null,
+    "google_place_id": "ChIJn9CMwAmJfg0RF1U63j30XK4",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJn9CMwAmJfg0RF1U63j30XK4"
+  },
+  {
+    "id": 82,
+    "name": "APC Sidi El Bachir",
+    "category": "Administrations Publiques",
+    "subcategory": "Mairie (APC)",
+    "city": "Oran",
+    "address": "Rue des Freres Niati, Oran",
+    "location": {
+      "lat": 35.694093,
+      "lng": -0.644212
+    },
+    "rating": 3.5,
+    "rating_count": 2,
+    "phone": null,
+    "google_place_id": "ChIJCRLlHgKJfg0RjspA7fNirAg",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJCRLlHgKJfg0RjspA7fNirAg"
+  },
+  {
+    "id": 83,
+    "name": "Mairie (APC) Antenne USTO",
+    "category": "Administrations Publiques",
+    "subcategory": "Mairie (APC)",
+    "city": "Oran",
+    "address": "Rond-Point Les 3 Cliniques, Bir El Djir",
+    "location": {
+      "lat": 35.706469,
+      "lng": -0.588207
+    },
+    "rating": 4.0,
+    "rating_count": 6,
+    "phone": "+213 670 42 47 56",
+    "google_place_id": "ChIJmbp8HY5ifg0RlWllc2MFgXk",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJmbp8HY5ifg0RlWllc2MFgXk"
+  },
+  {
+    "id": 84,
+    "name": "Mairie Les Castors El Makkari",
+    "category": "Administrations Publiques",
+    "subcategory": "Mairie (APC)",
+    "city": "Oran",
+    "address": "M9VP+87V, Oran",
+    "location": {
+      "lat": 35.693331,
+      "lng": -0.61375
+    },
+    "rating": 2.8,
+    "rating_count": 9,
+    "phone": null,
+    "google_place_id": "ChIJxeJGXeGJfg0RgUeBiqZDPjY",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJxeJGXeGJfg0RgUeBiqZDPjY"
+  },
+  {
+    "id": 85,
+    "name": "Mairie Seddikia",
+    "category": "Administrations Publiques",
+    "subcategory": "Mairie (APC)",
+    "city": "Oran",
+    "address": "54 Av. d'Arcole, Oran",
+    "location": {
+      "lat": 35.707005,
+      "lng": -0.615768
+    },
+    "rating": 3.4,
+    "rating_count": 10,
+    "phone": null,
+    "google_place_id": "ChIJDfkj-DmIfg0ROG6Ppt87SMw",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJDfkj-DmIfg0ROG6Ppt87SMw"
+  },
+  {
+    "id": 86,
+    "name": "Algiers City Centre - Hôtel de Ville",
+    "category": "Administrations Publiques",
+    "subcategory": "Mairie (APC)",
+    "city": "Alger",
+    "address": "Rue Ben M'hidi Larbi, Alger Centre",
+    "location": {
+      "lat": 36.776243,
+      "lng": 3.057737
+    },
+    "rating": 3.6,
+    "rating_count": 50,
+    "phone": "+213 23 18 16 01",
+    "google_place_id": "ChIJwzpaCviyjxIRGkQe5W7FpOs",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJwzpaCviyjxIRGkQe5W7FpOs"
+  },
+  {
+    "id": 87,
+    "name": "APC Alger Centre",
+    "category": "Administrations Publiques",
+    "subcategory": "Mairie (APC)",
+    "city": "Alger",
+    "address": "Rue A. Harriched, Alger Centre",
+    "location": {
+      "lat": 36.776528,
+      "lng": 3.057452
+    },
+    "rating": 2.1,
+    "rating_count": 12,
+    "phone": "+213 23 50 81 25",
+    "google_place_id": "ChIJJSQy3leyjxIRmRf4DtL2sEQ",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJJSQy3leyjxIRmRf4DtL2sEQ"
+  },
+  {
+    "id": 88,
+    "name": "APC Principale Mairie d'El Achour",
+    "category": "Administrations Publiques",
+    "subcategory": "Mairie (APC)",
+    "city": "Alger",
+    "address": "Rue de la Mairie, El Achour",
+    "location": {
+      "lat": 36.733773,
+      "lng": 2.992195
+    },
+    "rating": 3.7,
+    "rating_count": 83,
+    "phone": "+213 558 18 07 51",
+    "google_place_id": "ChIJFXYjrSSujxIR1oM1rwnpDX0",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJFXYjrSSujxIR1oM1rwnpDX0"
+  },
+  {
+    "id": 89,
+    "name": "APC Dely Ibrahim",
+    "category": "Administrations Publiques",
+    "subcategory": "Mairie (APC)",
+    "city": "Alger",
+    "address": "N5, Dély Ibrahim",
+    "location": {
+      "lat": 36.748681,
+      "lng": 2.98867
+    },
+    "rating": 2.4,
+    "rating_count": 49,
+    "phone": "+213 561 29 77 56",
+    "google_place_id": "ChIJ802L6tmxjxIRUIl8sxxq9cI",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ802L6tmxjxIRUIl8sxxq9cI"
+  },
+  {
+    "id": 90,
+    "name": "APC Chéraga",
+    "category": "Administrations Publiques",
+    "subcategory": "Mairie (APC)",
+    "city": "Alger",
+    "address": "Chéraga",
+    "location": {
+      "lat": 36.760297,
+      "lng": 2.963274
+    },
+    "rating": 1.8,
+    "rating_count": 17,
+    "phone": "+213 23 36 35 15",
+    "google_place_id": "ChIJrzZ25pCxjxIR82hMWk3G5g0",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJrzZ25pCxjxIR82hMWk3G5g0"
+  },
+  {
+    "id": 91,
+    "name": "Mairie de Sebala - Draria",
+    "category": "Administrations Publiques",
+    "subcategory": "Mairie (APC)",
+    "city": "Alger",
+    "address": "Rte de Sebala, Draria",
+    "location": {
+      "lat": 36.725446,
+      "lng": 3.011338
+    },
+    "rating": 4.1,
+    "rating_count": 22,
+    "phone": null,
+    "google_place_id": "ChIJeQXMwpivjxIRz2X53UW6DR0",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJeQXMwpivjxIRz2X53UW6DR0"
+  },
+  {
+    "id": 92,
+    "name": "APC de Draria",
+    "category": "Administrations Publiques",
+    "subcategory": "Mairie (APC)",
+    "city": "Alger",
+    "address": "PXCV+5MX, Draria",
+    "location": {
+      "lat": 36.720488,
+      "lng": 2.994229
+    },
+    "rating": 2.7,
+    "rating_count": 15,
+    "phone": null,
+    "google_place_id": "ChIJ6bUDrbqvjxIRY45et_bYDqE",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ6bUDrbqvjxIRY45et_bYDqE"
+  },
+  {
+    "id": 93,
+    "name": "CNAS Gambetta",
+    "category": "Administrations Publiques",
+    "subcategory": "CNAS (Sécurité Sociale)",
+    "city": "Oran",
+    "address": "P95G+FCH, Oran",
+    "location": {
+      "lat": 35.70868,
+      "lng": -0.623898
+    },
+    "rating": 2.4,
+    "rating_count": 48,
+    "phone": null,
+    "google_place_id": "ChIJM81mYEaIfg0RhIJlwrRKcQY",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJM81mYEaIfg0RhIJlwrRKcQY"
+  },
+  {
+    "id": 94,
+    "name": "CNAS Oran",
+    "category": "Administrations Publiques",
+    "subcategory": "CNAS (Sécurité Sociale)",
+    "city": "Oran",
+    "address": "Rue Saddour Lahouari, Oran",
+    "location": {
+      "lat": 35.694039,
+      "lng": -0.631512
+    },
+    "rating": 3.4,
+    "rating_count": 44,
+    "phone": "+213 41 74 60 10",
+    "google_place_id": "ChIJr1UfI62Jfg0RkcSvqPuxFes",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJr1UfI62Jfg0RkcSvqPuxFes"
+  },
+  {
+    "id": 95,
+    "name": "CNAS Yaghmoracen",
+    "category": "Administrations Publiques",
+    "subcategory": "CNAS (Sécurité Sociale)",
+    "city": "Oran",
+    "address": "11 Rue Benaoum Benzerga, Oran 3100",
+    "location": {
+      "lat": 35.67189,
+      "lng": -0.663501
+    },
+    "rating": 3.1,
+    "rating_count": 10,
+    "phone": null,
+    "google_place_id": "ChIJ4R00NkeJfg0RxI2b1NDc8Is",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ4R00NkeJfg0RxI2b1NDc8Is"
+  },
+  {
+    "id": 96,
+    "name": "CNAS Senior Management (Ben Aknoun)",
+    "category": "Administrations Publiques",
+    "subcategory": "CNAS (Sécurité Sociale)",
+    "city": "Alger",
+    "address": "Rue des deux bassins, Ben Aknoun 16028",
+    "location": {
+      "lat": 36.753814,
+      "lng": 3.004259
+    },
+    "rating": 3.2,
+    "rating_count": 98,
+    "phone": "+213 21 91 16 66",
+    "google_place_id": "ChIJSRM2muixjxIR6WntekcSg4w",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJSRM2muixjxIR6WntekcSg4w"
+  },
+  {
+    "id": 97,
+    "name": "CNAS Algiers Agency (Casbah)",
+    "category": "Administrations Publiques",
+    "subcategory": "CNAS (Sécurité Sociale)",
+    "city": "Alger",
+    "address": "1 Av. du 1er Novembre, Casbah",
+    "location": {
+      "lat": 36.787021,
+      "lng": 3.063898
+    },
+    "rating": 3.6,
+    "rating_count": 54,
+    "phone": "+213 23 38 49 52",
+    "google_place_id": "ChIJbV80FgKzjxIR_MX7rN880Ms",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJbV80FgKzjxIR_MX7rN880Ms"
+  },
+  {
+    "id": 98,
+    "name": "Sécurité Sociale CNAS Didouche Mourad",
+    "category": "Administrations Publiques",
+    "subcategory": "CNAS (Sécurité Sociale)",
+    "city": "Alger",
+    "address": "126 Rue Didouche Mourad, Alger Centre",
+    "location": {
+      "lat": 36.762433,
+      "lng": 3.046862
+    },
+    "rating": 3.1,
+    "rating_count": 49,
+    "phone": "+213 21 43 88 51",
+    "google_place_id": "ChIJi1lrZWiyjxIRDoDjghskkuI",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJi1lrZWiyjxIRDoDjghskkuI"
+  },
+  {
+    "id": 99,
+    "name": "CNAS Hussein Dey",
+    "category": "Administrations Publiques",
+    "subcategory": "CNAS (Sécurité Sociale)",
+    "city": "Alger",
+    "address": "07 Rue Boudjemaa Moghni, Hussein Dey",
+    "location": {
+      "lat": 36.742402,
+      "lng": 3.097101
+    },
+    "rating": 2.8,
+    "rating_count": 39,
+    "phone": "+213 21 77 88 00",
+    "google_place_id": "ChIJtRvYuGKzjxIRDAIzQ6HidSs",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJtRvYuGKzjxIRDAIzQ6HidSs"
+  },
+  {
+    "id": 100,
+    "name": "CNAS Ben Aknoun (Caisse Nationale)",
+    "category": "Administrations Publiques",
+    "subcategory": "CNAS (Sécurité Sociale)",
+    "city": "Alger",
+    "address": "Ben Aknoun",
+    "location": {
+      "lat": 36.753764,
+      "lng": 3.004251
+    },
+    "rating": 4.2,
+    "rating_count": 5,
+    "phone": "+213 23 38 42 89",
+    "google_place_id": "ChIJxWhCluWxjxIRiUiYRiKfLiU",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJxWhCluWxjxIRiUiYRiKfLiU"
+  },
+  {
+    "id": 101,
+    "name": "CNAS El Biar",
+    "category": "Administrations Publiques",
+    "subcategory": "CNAS (Sécurité Sociale)",
+    "city": "Alger",
+    "address": "Rue de Traité, El Biar",
+    "location": {
+      "lat": 36.768702,
+      "lng": 3.02706
+    },
+    "rating": 2.6,
+    "rating_count": 67,
+    "phone": "+213 21 43 88 51",
+    "google_place_id": "ChIJwTW0MvKzjxIRSYgAmBPfI6A",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJwTW0MvKzjxIRSYgAmBPfI6A"
+  },
+  {
+    "id": 102,
+    "name": "Wilaya d'Oran",
+    "category": "Administrations Publiques",
+    "subcategory": "Wilaya",
+    "city": "Oran",
+    "address": "31000, Oran",
+    "location": {
+      "lat": 35.70334,
+      "lng": -0.629484
+    },
+    "rating": 4.0,
+    "rating_count": 40,
+    "phone": "+213 41 31 30 69",
+    "google_place_id": "ChIJoTgZM06Ifg0RNskJXa77HeY",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJoTgZM06Ifg0RNskJXa77HeY"
+  },
+  {
+    "id": 103,
+    "name": "Wilaya d'Alger",
+    "category": "Administrations Publiques",
+    "subcategory": "Wilaya",
+    "city": "Alger",
+    "address": "45 Rue Asselah Hocine, Alger Centre",
+    "location": {
+      "lat": 36.775328,
+      "lng": 3.05979
+    },
+    "rating": 4.2,
+    "rating_count": 59,
+    "phone": "+213 21 73 00 73",
+    "google_place_id": "ChIJLQFcKfiyjxIRcmf-0GF-e2A",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJLQFcKfiyjxIRcmf-0GF-e2A"
+  },
+  {
+    "id": 104,
+    "name": "Ikram Beauty Hair",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salon de coiffure",
+    "city": "Oran",
+    "address": "PCF7+PVG, Oran",
+    "location": {
+      "lat": 35.724303,
+      "lng": -0.585289
+    },
+    "rating": 5.0,
+    "rating_count": 35,
+    "phone": "+213 790 44 20 82",
+    "google_place_id": "ChIJPXf8FpNjfg0RX4dwjufNSaE",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJPXf8FpNjfg0RX4dwjufNSaE"
+  },
+  {
+    "id": 105,
+    "name": "Coiffure Nour Hayet",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salon de coiffure",
+    "city": "Oran",
+    "address": "PFR6+R6J, Bir El Djir",
+    "location": {
+      "lat": 35.742091,
+      "lng": -0.539384
+    },
+    "rating": 4.1,
+    "rating_count": 280,
+    "phone": null,
+    "google_place_id": "ChIJ-4oDNkV9fg0RuBvsnhHJOdQ",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ-4oDNkV9fg0RuBvsnhHJOdQ"
+  },
+  {
+    "id": 106,
+    "name": "Hamitto Coiffeur",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salon de coiffure",
+    "city": "Oran",
+    "address": "Rue Ibn Tofeli, Oran",
+    "location": {
+      "lat": 35.707637,
+      "lng": -0.621437
+    },
+    "rating": 4.9,
+    "rating_count": 12,
+    "phone": null,
+    "google_place_id": "ChIJ7RDp7xSJfg0RCIaHXse_z3c",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ7RDp7xSJfg0RCIaHXse_z3c"
+  },
+  {
+    "id": 107,
+    "name": "L'UNIQUE ORAN - Salon de coiffure hommes",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salon de coiffure",
+    "city": "Oran",
+    "address": "Bir El Djir",
+    "location": {
+      "lat": 35.731098,
+      "lng": -0.584974
+    },
+    "rating": 3.1,
+    "rating_count": 29,
+    "phone": "+213 553 90 02 99",
+    "google_place_id": "ChIJW2_VIdZjfg0Rqnd6KyJ45xs",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJW2_VIdZjfg0Rqnd6KyJ45xs"
+  },
+  {
+    "id": 108,
+    "name": "Pro Barber",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salon de coiffure",
+    "city": "Oran",
+    "address": "Oran",
+    "location": {
+      "lat": 35.701971,
+      "lng": -0.608903
+    },
+    "rating": 4.7,
+    "rating_count": 13,
+    "phone": "+213 782 73 10 76",
+    "google_place_id": "ChIJSS8ShmGJfg0RpWnowOQ2ynk",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJSS8ShmGJfg0RpWnowOQ2ynk"
+  },
+  {
+    "id": 109,
+    "name": "PAVANA",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salon de coiffure / Institut de beauté",
+    "city": "Alger",
+    "address": "24 Rue Hadj Ahmed Mohamed, Hydra 16000",
+    "location": {
+      "lat": 36.748074,
+      "lng": 3.036506
+    },
+    "rating": 4.7,
+    "rating_count": 893,
+    "phone": "+213 553 24 29 28",
+    "google_place_id": "ChIJ7eIfXQuyjxIRRjxGQRUaoOA",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ7eIfXQuyjxIRRjxGQRUaoOA"
+  },
+  {
+    "id": 110,
+    "name": "Ô Féminin Coiffeuse",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salon de coiffure",
+    "city": "Alger",
+    "address": "Cooperative el bina, El Achour 16106",
+    "location": {
+      "lat": 36.744175,
+      "lng": 2.988588
+    },
+    "rating": 4.8,
+    "rating_count": 150,
+    "phone": "+213 771 72 72 74",
+    "google_place_id": "ChIJUxp29CKtjxIRWR1KQUZkI5E",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJUxp29CKtjxIRWR1KQUZkI5E"
+  },
+  {
+    "id": 111,
+    "name": "Maison de Joelle",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salon de coiffure",
+    "city": "Alger",
+    "address": "50 Rue Belkacem AMANI, Hydra 16000",
+    "location": {
+      "lat": 36.742734,
+      "lng": 3.03324
+    },
+    "rating": 4.5,
+    "rating_count": 266,
+    "phone": "+213 540 63 14 68",
+    "google_place_id": "ChIJz25BMnCtjxIR-Ild-N4WZ9Y",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJz25BMnCtjxIR-Ild-N4WZ9Y"
+  },
+  {
+    "id": 112,
+    "name": "Emerya Sidi Yahia",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salon de coiffure",
+    "city": "Alger",
+    "address": "6 Chem. Sidi Yahia, Bir Mourad Raïs 16000",
+    "location": {
+      "lat": 36.740345,
+      "lng": 3.039768
+    },
+    "rating": 4.4,
+    "rating_count": 867,
+    "phone": "+213 553 46 36 08",
+    "google_place_id": "ChIJC9FocqCtjxIRHXDo_MoBepE",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJC9FocqCtjxIRHXDo_MoBepE"
+  },
+  {
+    "id": 113,
+    "name": "Caroline Wilfart - Institut de beauté et coiffure",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salon de coiffure",
+    "city": "Alger",
+    "address": "65 Rue Ali Haddad, El Mouradia 16000",
+    "location": {
+      "lat": 36.749178,
+      "lng": 3.053825
+    },
+    "rating": 5.0,
+    "rating_count": 57,
+    "phone": "+213 563 52 44 32",
+    "google_place_id": "ChIJgSinRJazjxIR8e_hBFGxMAY",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJgSinRJazjxIRe_hBFGxMAY"
+  },
+  {
+    "id": 114,
+    "name": "Coiffeur Le Boss",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salon de coiffure",
+    "city": "Alger",
+    "address": "28 Bd Colonel Krim Belkacem, Alger Centre 16000",
+    "location": {
+      "lat": 36.772105,
+      "lng": 3.051869
+    },
+    "rating": 4.8,
+    "rating_count": 157,
+    "phone": "+213 781 27 78 41",
+    "google_place_id": "ChIJjUozz1uyjxIRSEJv1dYvT5A",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJjUozz1uyjxIRSEJv1dYvT5A"
+  },
+  {
+    "id": 115,
+    "name": "Power GYM",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salle de sport",
+    "city": "Oran",
+    "address": "Lot 06 Coopérative Hachemi Ghazali, Oran 31056",
+    "location": {
+      "lat": 35.711661,
+      "lng": -0.593561
+    },
+    "rating": 4.4,
+    "rating_count": 166,
+    "phone": "+213 775 89 31 99",
+    "google_place_id": "ChIJd6CVJppifg0RSHJECwm2cwo",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJd6CVJppifg0RSHJECwm2cwo"
+  },
+  {
+    "id": 116,
+    "name": "Power Fitness Club DZ Oran",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salle de sport",
+    "city": "Oran",
+    "address": "PCC4+27, Oran",
+    "location": {
+      "lat": 35.721459,
+      "lng": -0.585982
+    },
+    "rating": 4.3,
+    "rating_count": 79,
+    "phone": null,
+    "google_place_id": "ChIJZTgn2dRjfg0RtPR1LXnB4yY",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJZTgn2dRjfg0RtPR1LXnB4yY"
+  },
+  {
+    "id": 117,
+    "name": "168 Fitness Oran",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salle de sport",
+    "city": "Oran",
+    "address": "31000, Oran",
+    "location": {
+      "lat": 35.695004,
+      "lng": -0.616874
+    },
+    "rating": 4.6,
+    "rating_count": 25,
+    "phone": "+213 555 16 81 68",
+    "google_place_id": "ChIJE1wygNGJfg0Ruiny-1ObfNo",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJE1wygNGJfg0Ruiny-1ObfNo"
+  },
+  {
+    "id": 118,
+    "name": "Ma-Fitness",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salle de sport",
+    "city": "Oran",
+    "address": "PFR6+27, Bir El Djir",
+    "location": {
+      "lat": 35.740503,
+      "lng": -0.539581
+    },
+    "rating": 4.2,
+    "rating_count": 162,
+    "phone": "+213 674 98 98 09",
+    "google_place_id": "ChIJbxyqkWl9fg0REfduGRrOkaM",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJbxyqkWl9fg0REfduGRrOkaM"
+  },
+  {
+    "id": 119,
+    "name": "Oran Gym",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salle de sport",
+    "city": "Oran",
+    "address": "Av. Lieutenant Smain, Oran",
+    "location": {
+      "lat": 35.682241,
+      "lng": -0.655856
+    },
+    "rating": 4.6,
+    "rating_count": 11,
+    "phone": "+213 554 15 38 95",
+    "google_place_id": "ChIJYVmgHwCJfg0Rfme1XKdbwyU",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJYVmgHwCJfg0Rfme1XKdbwyU"
+  },
+  {
+    "id": 120,
+    "name": "Gym Room Hichami",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salle de sport",
+    "city": "Oran",
+    "address": "Rue Belair, Oran 31000",
+    "location": {
+      "lat": 35.700944,
+      "lng": -0.628042
+    },
+    "rating": 4.5,
+    "rating_count": 50,
+    "phone": "+213 41 85 26 41",
+    "google_place_id": "ChIJ0y8hd06Ifg0RqXYaGq07If8",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ0y8hd06Ifg0RqXYaGq07If8"
+  },
+  {
+    "id": 121,
+    "name": "Energym Alger",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salle de sport",
+    "city": "Alger",
+    "address": "5 rue bouhamidi, Alger Centre 16000",
+    "location": {
+      "lat": 36.777271,
+      "lng": 3.058278
+    },
+    "rating": 4.3,
+    "rating_count": 145,
+    "phone": "+213 794 08 14 59",
+    "google_place_id": "ChIJ9dJX_qyzjxIRWtFRFrBWFik",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ9dJX_qyzjxIRWtFRFrBWFik"
+  },
+  {
+    "id": 122,
+    "name": "Cosmo GYM",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salle de sport",
+    "city": "Alger",
+    "address": "Chem. de l'avenir, El Achour",
+    "location": {
+      "lat": 36.74503,
+      "lng": 3.001178
+    },
+    "rating": 4.7,
+    "rating_count": 57,
+    "phone": "+213 551 57 46 15",
+    "google_place_id": "ChIJFdlXlLOxjxIRhKwmWF2Vwcg",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJFdlXlLOxjxIRhKwmWF2Vwcg"
+  },
+  {
+    "id": 123,
+    "name": "SARL The Gymland",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salle de sport",
+    "city": "Alger",
+    "address": "Cité 440 logts, Gué de Constantine 16029",
+    "location": {
+      "lat": 36.697638,
+      "lng": 3.053478
+    },
+    "rating": 4.3,
+    "rating_count": 246,
+    "phone": "+213 554 62 82 66",
+    "google_place_id": "ChIJUVxzPvGtjxIRkDGOr3IdMqA",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJUVxzPvGtjxIRkDGOr3IdMqA"
+  },
+  {
+    "id": 124,
+    "name": "California Gym",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salle de sport",
+    "city": "Alger",
+    "address": "Bab Ezzouar 16311",
+    "location": {
+      "lat": 36.708858,
+      "lng": 3.190754
+    },
+    "rating": 4.4,
+    "rating_count": 189,
+    "phone": "+213 780 80 50 88",
+    "google_place_id": "ChIJ87lQL0RRjhIRoK3Z_Aimaqs",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ87lQL0RRjhIRoK3Z_Aimaqs"
+  },
+  {
+    "id": 125,
+    "name": "Oxygène Fitness Club",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salle de sport",
+    "city": "Alger",
+    "address": "Hydra",
+    "location": {
+      "lat": 36.7398,
+      "lng": 3.038219
+    },
+    "rating": 4.4,
+    "rating_count": 61,
+    "phone": "+213 770 27 42 74",
+    "google_place_id": "ChIJqapeGt6tjxIRExO5t1AJQDY",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJqapeGt6tjxIRExO5t1AJQDY"
+  },
+  {
+    "id": 126,
+    "name": "Bk Sports Kouba",
+    "category": "Commerces Grand Public",
+    "subcategory": "Salle de sport",
+    "city": "Alger",
+    "address": "31 Parc Ben Omar, Kouba",
+    "location": {
+      "lat": 36.727853,
+      "lng": 3.08881
+    },
+    "rating": 4.8,
+    "rating_count": 209,
+    "phone": "+213 550 66 96 96",
+    "google_place_id": "ChIJDz2M5VytjxIRKD7rJj7seqg",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJDz2M5VytjxIRKD7rJj7seqg"
+  },
+  {
+    "id": 127,
+    "name": "Allure Beauty Salon",
+    "category": "Commerces Grand Public",
+    "subcategory": "Institut de beauté / esthétique",
+    "city": "Oran",
+    "address": "21 Rue Boukhatem, Oran 31000",
+    "location": {
+      "lat": 35.710808,
+      "lng": -0.610475
+    },
+    "rating": 4.9,
+    "rating_count": 71,
+    "phone": "+213 798 68 05 25",
+    "google_place_id": "ChIJsR5zqRyJfg0RMt56vaPq2Iw",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJsR5zqRyJfg0RMt56vaPq2Iw"
+  },
+  {
+    "id": 128,
+    "name": "Belleza Institut de Beauté",
+    "category": "Commerces Grand Public",
+    "subcategory": "Institut de beauté / esthétique",
+    "city": "Oran",
+    "address": "PC6M+5W5, Oran",
+    "location": {
+      "lat": 35.710294,
+      "lng": -0.565069
+    },
+    "rating": 4.9,
+    "rating_count": 96,
+    "phone": "+213 555 45 78 18",
+    "google_place_id": "ChIJV6xUD5Zjfg0RE8k1jsNyQZw",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJV6xUD5Zjfg0RE8k1jsNyQZw"
+  },
+  {
+    "id": 129,
+    "name": "Beauty Time - Salon de beauté & SPA",
+    "category": "Commerces Grand Public",
+    "subcategory": "Institut de beauté / esthétique",
+    "city": "Oran",
+    "address": "Oran 31000",
+    "location": {
+      "lat": 35.712425,
+      "lng": -0.564647
+    },
+    "rating": 5.0,
+    "rating_count": 28,
+    "phone": "+213 656 61 16 19",
+    "google_place_id": "ChIJG4OVAgBjfg0Rckd8-y-Jj4Y",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJG4OVAgBjfg0Rckd8-y-Jj4Y"
+  },
+  {
+    "id": 130,
+    "name": "Meli Millou - L'atelier du regard",
+    "category": "Commerces Grand Public",
+    "subcategory": "Institut de beauté / esthétique",
+    "city": "Oran",
+    "address": "13 Boulevard Millenium 1, Bir El Djir",
+    "location": {
+      "lat": 35.727754,
+      "lng": -0.563479
+    },
+    "rating": 4.7,
+    "rating_count": 49,
+    "phone": "+213 549 03 48 99",
+    "google_place_id": "ChIJXzjPXpZjfg0R2_lf3DreY0k",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJXzjPXpZjfg0R2_lf3DreY0k"
+  },
+  {
+    "id": 131,
+    "name": "VISTAL - Sport, bien-être & esthétique",
+    "category": "Commerces Grand Public",
+    "subcategory": "Institut de beauté / esthétique",
+    "city": "Oran",
+    "address": "13 rue Labdi Lakhdar, Bir El Djir",
+    "location": {
+      "lat": 35.717698,
+      "lng": -0.568438
+    },
+    "rating": 4.6,
+    "rating_count": 293,
+    "phone": null,
+    "google_place_id": "ChIJ-T0q9Rhjfg0RNYcrgR4ViL0",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ-T0q9Rhjfg0RNYcrgR4ViL0"
+  },
+  {
+    "id": 132,
+    "name": "Le Miroir",
+    "category": "Commerces Grand Public",
+    "subcategory": "Institut de beauté / esthétique",
+    "city": "Oran",
+    "address": "M986+WH6, Oran",
+    "location": {
+      "lat": 35.667278,
+      "lng": -0.638595
+    },
+    "rating": 4.5,
+    "rating_count": 68,
+    "phone": "+213 555 20 31 15",
+    "google_place_id": "ChIJC3bK8iaIfg0RxTcQiVszH3M",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJC3bK8iaIfg0RxTcQiVszH3M"
+  },
+  {
+    "id": 133,
+    "name": "JOVEN Institut de beauté et soins",
+    "category": "Commerces Grand Public",
+    "subcategory": "Institut de beauté / esthétique",
+    "city": "Alger",
+    "address": "Chemin de la Madeleine, Hydra",
+    "location": {
+      "lat": 36.749961,
+      "lng": 3.020631
+    },
+    "rating": 4.8,
+    "rating_count": 234,
+    "phone": "+213 781 08 80 61",
+    "google_place_id": "ChIJ2VjXNoCzjxIR3sunJlbnhSo",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ2VjXNoCzjxIR3sunJlbnhSo"
+  },
+  {
+    "id": 134,
+    "name": "DIAMANTA Institut (Beauté & bien-être)",
+    "category": "Commerces Grand Public",
+    "subcategory": "Institut de beauté / esthétique",
+    "city": "Alger",
+    "address": "18 rue d'Auzia, Hydra 16000",
+    "location": {
+      "lat": 36.74798,
+      "lng": 3.033564
+    },
+    "rating": 4.9,
+    "rating_count": 102,
+    "phone": "+213 699 21 08 35",
+    "google_place_id": "ChIJfZ2ZvcGzjxIRkvX8j_LLxOs",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJfZ2ZvcGzjxIRkvX8j_LLxOs"
+  },
+  {
+    "id": 135,
+    "name": "Confidence Beauté",
+    "category": "Commerces Grand Public",
+    "subcategory": "Institut de beauté / esthétique",
+    "city": "Alger",
+    "address": "05 Rue de Savoie, Hydra 16000",
+    "location": {
+      "lat": 36.747879,
+      "lng": 3.037707
+    },
+    "rating": 5.0,
+    "rating_count": 219,
+    "phone": "+213 542 09 71 08",
+    "google_place_id": "ChIJh1VX7MezjxIRMkslUBu-1Hs",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJh1VX7MezjxIRMkslUBu-1Hs"
+  },
+  {
+    "id": 136,
+    "name": "Nedjma Beauty",
+    "category": "Commerces Grand Public",
+    "subcategory": "Institut de beauté / esthétique",
+    "city": "Alger",
+    "address": "Coop dar echorti b4, Birkhadem",
+    "location": {
+      "lat": 36.707034,
+      "lng": 3.057849
+    },
+    "rating": 5.0,
+    "rating_count": 166,
+    "phone": "+213 552 13 36 61",
+    "google_place_id": "ChIJ72bNa7OtjxIRaeh1Yqc5iuY",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ72bNa7OtjxIRaeh1Yqc5iuY"
+  },
+  {
+    "id": 137,
+    "name": "Soho Clinic Dr Salhi - Laser & Médecine Esthétique",
+    "category": "Commerces Grand Public",
+    "subcategory": "Institut de beauté / esthétique",
+    "city": "Alger",
+    "address": "Cité 444 lots, Hydra 16016",
+    "location": {
+      "lat": 36.736022,
+      "lng": 3.031563
+    },
+    "rating": 4.9,
+    "rating_count": 1212,
+    "phone": "+213 560 62 06 20",
+    "google_place_id": "ChIJ79D0oOStjxIRzpY3lmpXs94",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ79D0oOStjxIRzpY3lmpXs94"
+  }
+]
